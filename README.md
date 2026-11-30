@@ -106,6 +106,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0001-two-sum](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
@@ -136,6 +137,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0013-roman-to-integer](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0242-valid-anagram) |
@@ -170,6 +172,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0035-search-insert-position](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0056-merge-intervals) |
@@ -258,6 +261,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0015-3sum](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0088-merge-sorted-array) |
