@@ -12,6 +12,7 @@ Automatically syncing code from LeetCode to GitHub
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Search Tree
 |  |
@@ -126,6 +127,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0496-next-greater-element-i](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1512-number-of-good-pairs) |
@@ -148,6 +150,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0451-sort-characters-by-frequency](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1773-count-items-matching-a-rule](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -222,6 +225,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0989-add-to-array-form-of-integer](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1095-find-in-mountain-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -279,6 +283,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0451-sort-characters-by-frequency](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -467,6 +472,7 @@ Automatically syncing code from LeetCode to GitHub
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -589,4 +595,8 @@ Automatically syncing code from LeetCode to GitHub
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
