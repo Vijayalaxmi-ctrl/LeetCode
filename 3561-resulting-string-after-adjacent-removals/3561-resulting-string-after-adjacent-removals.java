@@ -5,10 +5,9 @@ class Solution {
         for(int i  = 0 ; i < s.length() ; i++) {
             
             if(!st.isEmpty() && 
-            ((st.peek() == s.charAt(i) - 1) || 
-            (st.peek() == s.charAt(i) + 1) || 
+            (((Math.abs(st.peek() - s.charAt(i)) == 1 )|| 
             (st.peek()=='a' && s.charAt(i) == 'z' ) ||
-            (st.peek()=='z' && s.charAt(i) == 'a' ))) {
+            (st.peek()=='z' && s.charAt(i) == 'a' )))) {
                 st.pop();
                 continue;
             }
