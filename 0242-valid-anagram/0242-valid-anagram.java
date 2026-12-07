@@ -3,17 +3,27 @@ class Solution {
         if(s.length() != t.length()) {
             return false;
         }
-        HashMap<Character,Integer> mp = new HashMap<>();
+
+        HashMap<Character,Integer> mpp = new HashMap<>();
         for(int i = 0 ; i < s.length() ; i++) {
-            mp.put(s.charAt(i),mp.getOrDefault(s.charAt(i),0)+1);
+            char ch = s.charAt(i);
+            mpp.put(ch,mpp.getOrDefault(ch,0)+1);
         }
 
-        for(int j = 0; j < t.length() ; j++) {
-            if(!mp.containsKey(t.charAt(j)) || mp.get(t.charAt(j)) == 0) {
+        for(int i  = 0 ; i < t.length() ; i++) {
+            char ch = t.charAt(i);
+
+            if(!mpp.containsKey(ch)) {
                 return false;
             }
-            mp.put(t.charAt(j),mp.get(t.charAt(j))-1);
+        
+            mpp.put(ch,mpp.get(ch)-1);
+            
+            if(mpp.get(ch)==0) {
+                mpp.remove(ch);
+            }
+            
         }
-        return true;
+        return mpp.isEmpty();
     }
 }
