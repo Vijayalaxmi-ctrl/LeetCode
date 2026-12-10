@@ -133,6 +133,7 @@ Automatically syncing code from LeetCode to GitHub
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2295-replace-elements-in-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3731-find-missing-elements](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3731-find-missing-elements) |
@@ -266,6 +267,7 @@ Automatically syncing code from LeetCode to GitHub
 | [2104-sum-of-subarray-ranges](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -371,6 +373,7 @@ Automatically syncing code from LeetCode to GitHub
 | [1920-build-array-from-permutation](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2295-replace-elements-in-an-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
