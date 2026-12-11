@@ -164,6 +164,7 @@ Automatically syncing code from LeetCode to GitHub
 | [3331-find-subtree-sizes-after-changes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -356,6 +357,7 @@ Automatically syncing code from LeetCode to GitHub
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
