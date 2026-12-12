@@ -1,36 +1,28 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
+        List<List<Integer>> ans = new ArrayList<>();
         Arrays.sort(nums);
-        List<List<Integer>> list = new ArrayList<>();
-        for(int i = 0; i < nums.length-2 ; i++) {
-            
-            if(i > 0 && nums[i] == nums[i - 1]) {
+        for(int i = 0 ; i < nums.length ; i++) {
+            if(i>0 && nums[i] == nums[i-1]) {
                 continue;
             }
-
-            int j = i+1;
-            int k = nums.length - 1;
-            
-            while(j < k) {
-                int sum = nums[i] + nums[j] + nums[k];
-                if(sum == 0) {
-                    ArrayList<Integer> ans = new ArrayList<>(Arrays.asList(nums[i],nums[j],nums[k]));
-                    list.add(ans);
-                    j++;
-                    k--;
-                    while(j < k && nums[j] == nums[j - 1]) {
-                        j++;
-                    }
-                    while(j < k && nums[k] == nums[k + 1]) {
-                        k--;
-                    }
-                }else if (sum > 0) {
-                    k--;
+            int l = i+1;
+            int m = nums.length - 1;
+            while(l < m) {
+                if(nums[i] + nums[l] + nums[m] == 0) {
+                    ArrayList<Integer> temp = new ArrayList<>(Arrays.asList(nums[i],nums[l],nums[m]));
+                    ans.add(temp);
+                    l++;
+                    m--;
+                    while(l < m && nums[l] == nums[l-1]) l++;
+                    while(l < m && nums[m] == nums[m+1]) m--;
+                }else if(nums[i] + nums[l] + nums[m] > 0) {
+                    m--;
                 }else {
-                    j++;
+                    l++;
                 }
             }
         }
-        return list;
+        return ans;
     }
 }
