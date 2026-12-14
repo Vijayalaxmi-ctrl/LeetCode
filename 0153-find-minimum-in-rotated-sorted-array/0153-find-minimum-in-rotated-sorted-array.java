@@ -1,19 +1,18 @@
 class Solution {
-    public int findMin(int[] arr) {
+    public int findMin(int[] nums) {
         int low = 0;
-        int high = arr.length - 1;
-        int ans = Integer.MAX_VALUE;
+        int high = nums.length - 1;
+        int min = Integer.MAX_VALUE;
         while(low <= high) {
             int mid = low + (high - low)/2;
-
-            if(arr[low] <= arr[mid]) {
-                ans = Math.min(ans,arr[low]);
+            if(nums[low] <= nums[mid]) {
+                min = Math.min(nums[low],min);
                 low = mid + 1;
-            } else {
-                ans = Math.min(ans,arr[mid]);
-                high = mid - 1;
+            }else {
+                min = Math.min(nums[mid],min);
+                high = high -1;
             }
         }
-        return ans;
+        return min;
     }
 }
