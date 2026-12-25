@@ -3,8 +3,10 @@ class Solution {
         if(s.length() != goal.length()) {
             return false;
         }
-        String doubleS = s + s;
-        return doubleS.contains(goal);
+        String n = s + s;
+        if(n.contains(goal)) {
+            return true;
+        }
+        return false;
     }
-   
 }
