@@ -1,43 +1,33 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int first = firstOcc(nums,target);
-        if (first == nums.length || nums[first] != target) {
-            return new int[] {-1,-1};
-        }
-        return new int[] {first,secondOcc(nums,target)-1};
+        int[] ans = {-1,-1};
+        int start = search(nums,target,true);
+        int end = search(nums,target,false);
+        ans[0] = start;
+        ans[1] = end;
+        return ans;
     }
 
-    public int firstOcc(int[] arr, int target) {
-        int low = 0;
-        int high = arr.length - 1;
-        int ans = arr.length;
-        while(low <= high) {
-            int mid = low + (high - low)/2;
-            if(arr[mid] >= target) {
-                ans = mid;
-               
-                high = mid - 1;
-            }
-            else {
-                 low = mid + 1;
-            }
-        }
-        return ans;
-    }
-     
-    public int secondOcc(int[] arr,int target) {
-        int low = 0; 
-        int high = arr.length -1;
-        int ans = arr.length;
-        while(low <= high) {
-            int mid = low + (high - low)/2;
-            if(arr[mid] > target) {
-                ans = mid ;
-                high = mid - 1;
+    public int search(int[] nums , int target , boolean firstInd) {
+        int ans = -1;
+        int start = 0;
+        int end = nums.length -1;
+        while(start <= end) {
+            int mid= start + (end - start) /2;
+            if(target < nums[mid]) {
+                end = mid - 1;
+            }else if(target > nums[mid]) {
+                start = mid + 1;
             } else {
-            low = mid +1;
-        }}
-        return ans;
+                ans = mid;
+                if(firstInd) {
+                    end = mid - 1;
+                } else {
+                    start = mid + 1;
+                }
+            }
         }
-        
+        return ans;
     }
+
+}
