@@ -1,19 +1,18 @@
 class Solution {
     public int findNumbers(int[] nums) {
-        int count = 0;
+        int evenNum = 0;
         for(int i = 0 ; i < nums.length ; i++) {
-            int dig = nums[i];
-            int c = 0;
-            while(dig!=0) {
-                int rem = dig%10;
-                c++;
-                dig = dig/10;
+            int n = nums[i];
+            int cnt  = 0;
+            while(n > 0) {
+                int rem = n % 10;
+                cnt++;
+                n = n/10;
             }
-            if(c % 2==0) {
-                count++;  //1
+            if(cnt % 2 == 0) {
+                evenNum++;
             }
-            
         }
-        return count;
+        return evenNum;
     }
 }
