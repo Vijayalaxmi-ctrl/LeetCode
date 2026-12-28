@@ -82,6 +82,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0050-powx-n](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0509-fibonacci-number) |
@@ -223,6 +224,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0162-find-peak-element](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -328,11 +330,13 @@ Automatically syncing code from LeetCode to GitHub
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1291-sequential-digits) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -672,4 +676,16 @@ Automatically syncing code from LeetCode to GitHub
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
