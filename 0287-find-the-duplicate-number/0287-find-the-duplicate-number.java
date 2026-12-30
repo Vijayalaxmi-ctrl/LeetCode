@@ -1,25 +1,12 @@
 class Solution {
-    public int findDuplicate(int[] arr) {
-
-        int i = 0;
-        while(i < arr.length) {
-            if(arr[i] != i + 1) {
-                int correct = arr[i] - 1;
-                if(arr[i] != arr[correct]) {
-                    swap(arr,i,correct);
-                }else {
-                    return arr[correct];
-                }
-            } else {
-                i++;
+    public int findDuplicate(int[] nums) {
+        HashSet<Integer> st = new HashSet<>();
+        for(int i = 0 ; i < nums.length ; i++) {
+            if(st.contains(nums[i])) {
+                return nums[i];
             }
+            st.add(nums[i]);
         }
         return -1;
-    }    
-    
-    static void swap(int[] nums,int first,int second){
-        int temp = nums[first];
-        nums[first] = nums[second];
-        nums[second] = temp;
     }
 }
