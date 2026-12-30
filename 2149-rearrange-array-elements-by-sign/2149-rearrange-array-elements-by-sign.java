@@ -1,17 +1,19 @@
 class Solution {
     public int[] rearrangeArray(int[] nums) {
-        int[] res = new int[nums.length];
-        int pos = 0;
-        int neg = 1;
+        int[] ans = new int[nums.length];
+        int k = 0;
+        int x=0;
+        
         for(int i = 0 ; i < nums.length ; i++) {
-            if(nums[i] > 0){
-                res[pos] = nums[i];
-                pos+=2;
-            } else {
-                res[neg] = nums[i];
-                neg+=2;
+            if(nums[i] > 0) {
+                ans[2*k] = nums[i];
+                k++;
+            }else {
+                ans[2*x+1] = nums[i];
+                x++;
             }
+            
         }
-        return res;
+        return ans;
     }
 }
