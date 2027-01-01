@@ -29,6 +29,7 @@ Automatically syncing code from LeetCode to GitHub
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0493-reverse-pairs) |
@@ -498,6 +499,7 @@ Automatically syncing code from LeetCode to GitHub
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/Vijayalaxmi-ctrl/LeetCode/tree/master/1095-find-in-mountain-array) |
 ## Pigeonhole Principle
 |  |
